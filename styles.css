@@ -1,0 +1,508 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+/*Inicio*/
+#inicio{
+    padding: 100px;
+    border: 5px solid #2600ff;
+    background:linear-gradient(to right bottom, #5b06fa, #4e02c9);
+}
+#inicio h1{
+    font-size: 4rem;
+    text-align: center;
+    color: #dbd9d9;
+    text-transform: uppercase;
+    text-shadow: 2px 2px 10px #b763fb;
+    text-decoration: underline;
+    background: linear-gradient(to right, #bcb5c8, rgb(95, 19, 219),#0a1391);
+    padding: 20px;
+    border-radius: 40px;
+    border: 5px solid #3716f6bc;
+}
+#inicio .container{
+    width: 100%;
+    height: 60vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    top: -100px;
+}
+#inicio a{
+    font-size: 2rem;
+    background-color: #3716f6bc;
+    color: #fff;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 20px;
+    padding: 10px 20px;
+}
+
+#inicio .nav .justify-content-center{
+    display: flex;
+    justify-content: center;
+    background-color: hsl(249, 89%, 55%);
+    border-radius: 50px;
+}
+#inicio li{
+    list-style: none;
+    display: inline-block;
+    margin: 10px;
+}
+#inicio a:hover{
+    background-color: #010102;
+    color: #2e47e8;
+}
+#inicio .carousel-container{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    top: -100px;
+}
+/*Productos*/
+#productos{
+    padding: 100px;
+    border: 5px solid #2600ff;
+    background:linear-gradient(to right bottom, #5b06fa, #4e02c9);
+}
+#productos .container .nav2{
+    width: 100%;
+    height: 100px;
+    display: flex;
+    flex-direction: row;
+    justify-content:end;
+    align-items: center;
+    position: fixed;
+    top: 0;
+    right: 0;
+    z-index: 9999;
+    background-color: hsl(267, 94%, 63%);
+}
+#productos .container .nav2 ul{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    list-style: none;
+}
+#productos .container .nav2 li{
+    margin: 0 10px;
+}
+#productos .container .nav2 a{
+    display: block;
+    padding: 10px 20px;
+    color: #fff;
+    font-size: 2.2rem;
+    text-decoration: none;
+    border-radius: 20px;
+}
+#productos .container .nav2 a:hover{
+    background-color: #010102;
+    color: #2e47e8;
+}
+#productos .container .nav2 .logo2{
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+}
+#productos .container .nav2 .logo1{
+    width: 200px;
+    height: 80px;
+    border-radius: 10px 20px 10px 20px;
+    position: absolute;
+    left: 20px;
+    border: 3px solid #ffffffbc;
+}
+#productos h1{
+    margin-top: 80px;
+    font-size: 4rem;
+    text-align: center;
+    color: #dbd9d9;
+    text-transform: uppercase;
+    text-shadow: 2px 2px 10px #b763fb;
+    text-decoration: underline;
+    background: linear-gradient(to right, #bcb5c8, rgb(95, 19, 219),#0716e3);
+    padding: 20px;
+    border-radius: 40px;
+    border: 5px solid #3716f6bc;
+}
+#productos .container .row{
+    margin-top: 50px;
+}
+#productos .container .row .card{
+    width: 80%;
+    height: 500px;
+    margin-bottom: 30px;
+    border: 5px solid #3716f6bc;
+    border-radius: 20px;
+    box-shadow: 0px 0px 10px #3716f6bc;
+    transition: all 0.3s ease-in-out;
+}
+#productos .container .row .card img{
+    display: block;
+    width: 80%;
+    margin: auto;
+    margin-top: 20px;
+    height: auto;
+}
+/*gta6*/
+#gta6{
+    padding: 100px;
+    border: 5px solid #2600ff;
+    background:linear-gradient(to right bottom, #5b06fa, #4e02c9);
+}
+#gta6 .container .nav2{
+    width: 100%;
+    height: 100px;
+    display: flex;
+    flex-direction: row;
+    justify-content:end;
+    align-items: center;
+    position: fixed;
+    top: 0;
+    right: 0;
+    z-index: 9999;
+    background-color: hsl(267, 94%, 63%);
+}
+#gta6 .container .nav2 ul{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    list-style: none;
+}
+#gta6 .container .nav2 li{
+    margin: 0 10px;
+}
+#gta6 .container .nav2 a{
+    display: block;
+    padding: 10px 20px;
+    color: #fff;
+    font-size: 2.2rem;
+    text-decoration: none;
+    border-radius: 20px;
+}
+#gta6 .container .nav2 a:hover{
+    background-color: #010102;
+    color: #2e47e8;
+}
+#gta6 .container .nav2 .logo2{
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+}
+#gta6 .container .nav2 .logo1{
+    width: 200px;
+    height: 80px;
+    border-radius: 10px 20px 10px 20px;
+    position: absolute;
+    left: 20px;
+    border: 3px solid #ffffffbc;
+}
+#gta6 h1{
+    margin-top: 80px;
+    font-size: 4rem;
+    text-align: center;
+    color: #dbd9d9;
+    text-transform: uppercase;
+    text-shadow: 2px 2px 10px #b763fb;
+    text-decoration: underline;
+    background: linear-gradient(to right, #bcb5c8, rgb(95, 19, 219),#0716e3);
+    padding: 20px;
+    border-radius: 40px;
+    border: 5px solid #244df0bc;
+}
+#gta6 .container .row{
+    margin-top: 50px;
+}
+#gta6 .container .row .card{
+    width: 80%;
+    height: 500px;
+    margin-bottom: 30px;
+    border: 5px solid #244df0bc;
+    border-radius: 20px;
+    box-shadow: 0px 0px 10px #244df0bc;
+    transition: all 0.3s ease-in-out;
+}
+#gta6 .container .row .card img{
+    display: block;
+    width: 80%;
+    margin: auto;
+    margin-top: 20px;
+    height: auto;
+}
+#gta6 .container .row .col-md-12{
+    color: #fff;
+}
+#gta6 .container .row .col-md-12 h2{
+    font-size: 3rem;
+    text-align: center;
+    text-transform: uppercase;
+    text-shadow: 2px 2px 10px #b763fb;
+    text-decoration: underline;
+    background: linear-gradient(to right, #bcb5c8, rgb(95, 19, 219),#0716e3);
+    padding: 20px;
+    border-radius: 40px;
+    border: 5px solid #3716f6bc;
+}
+/*Contacto*/
+#contacto{
+    padding: 100px;
+    border: 5px solid #2600ff;
+    background:linear-gradient(to right bottom, #5b06fa, #4e02c9);
+}
+#contacto .container .nav2{
+    width: 100%;
+    height: 100px;
+    display: flex;
+    flex-direction: row;
+    justify-content:end;
+    align-items: center;
+    position: fixed;
+    top: 0;
+    right: 0;
+    z-index: 9999;
+    background-color: hsl(267, 94%, 63%);
+}
+#contacto .container .nav2 ul{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    list-style: none;
+}
+#contacto .container .nav2 li{
+    margin: 0 10px;
+}
+#contacto .container .nav2 a{
+    display: block;
+    padding: 10px 20px;
+    color: #fff;
+    font-size: 2.2rem;
+    text-decoration: none;
+    border-radius: 20px;
+}
+#contacto .container .nav2 a:hover{
+    background-color: #010102;
+    color: #2e47e8;
+}
+#contacto .container .nav2 .logo2{
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+}
+#contacto .container .nav2 .logo1{
+    width: 200px;
+    height: 80px;
+    border-radius: 10px 20px 10px 20px;
+    position: absolute;
+    left: 20px;
+    border: 3px solid #ffffffbc;
+}
+#contacto h1{
+    margin-top: 80px;
+    font-size: 4rem;
+    text-align: center;
+    color: #dbd9d9;
+    text-transform: uppercase;
+    text-shadow: 2px 2px 10px #b763fb;
+    text-decoration: underline;
+    background: linear-gradient(to right, #bcb5c8, rgb(95, 19, 219),#0716e3);
+    padding: 20px;
+    border-radius: 40px;
+    border: 5px solid #3716f6bc;
+}
+#contacto .container p{
+    font-size: 2rem;
+    text-align: center;
+    color: #fff;
+}
+#contacto .container form{
+    width: 100%;
+    max-width: 600px;
+    margin: auto;
+    margin-top: 50px;
+}
+#contacto .container form input, #contacto .container form textarea{
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 20px;
+    border: 2px solid #244df0bc;
+    border-radius: 10px;
+    font-size: 1.5rem;
+}
+#contacto .container form button{
+    width: 100%;
+    padding: 10px;
+    background-color: #244df0bc;
+    color: #fff;
+    border: none;
+    border-radius: 10px;
+    font-size: 1.5rem;
+    cursor: pointer;
+}
+#contacto .pagina-oficial p{
+    color: #fff;
+}
+#contacto .pagina-oficial h2{
+    font-size: 3rem;
+    text-align: center;
+    text-transform: uppercase;
+    text-shadow: 2px 2px 10px #b763fb;
+    text-decoration: underline;
+    padding: 20px;
+    border-radius: 40px;
+}
+
+/* Ajustes para pantallas de distintos tamaños */
+img{
+    max-width: 100%;
+    height: auto;
+}
+
+#inicio,
+#productos,
+#gta6,
+#contacto{
+    padding: clamp(1rem, 5vw, 6.25rem);
+}
+
+#productos .container .row .card,
+#gta6 .container .row .card{
+    width: 100%;
+    height: 100%;
+}
+
+#productos .container .row .card img,
+#gta6 .container .row .card img{
+    max-height: 240px;
+    object-fit: contain;
+}
+
+#inicio .carousel-container{
+    max-width: 960px;
+    margin-inline: auto;
+}
+
+#inicio .carousel-container img{
+    max-height: 60vh;
+    object-fit: contain;
+}
+
+@media (max-width: 991.98px){
+    #inicio h1,
+    #productos h1,
+    #gta6 h1,
+    #contacto h1{
+        font-size: clamp(1.7rem, 7vw, 2.5rem);
+        padding: 1rem;
+        border-radius: 1.5rem;
+    }
+
+    #inicio .container{
+        height: auto;
+        top: 0;
+    }
+
+    #inicio .nav .justify-content-center{
+        width: 100%;
+        flex-wrap: wrap;
+        border-radius: 1.5rem;
+    }
+
+    #inicio .nav li{
+        margin: 0.25rem;
+    }
+
+    #inicio a{
+        font-size: 1.1rem;
+        padding: 0.5rem 0.75rem;
+    }
+
+    #inicio .carousel-container{
+        top: 0;
+        padding: 0;
+    }
+
+    #productos,
+    #gta6,
+    #contacto{
+        padding: 88px 1rem 2rem;
+    }
+
+    #productos .container .nav2,
+    #gta6 .container .nav2,
+    #contacto .container .nav2{
+        width: 100%;
+        height: auto;
+        min-height: 64px;
+        left: 0;
+        right: 0;
+        justify-content: flex-end;
+        padding: 0.5rem;
+    }
+
+    #productos .container .nav2 .logo1,
+    #gta6 .container .nav2 .logo1,
+    #contacto .container .nav2 .logo1{
+        width: 100px;
+        height: auto;
+        max-height: 48px;
+        left: 0.5rem;
+        object-fit: contain;
+    }
+
+    #productos .container .nav2 .logo2,
+    #gta6 .container .nav2 .logo2,
+    #contacto .container .nav2 .logo2{
+        display: none;
+    }
+
+    #productos .container .nav2 ul,
+    #gta6 .container .nav2 ul,
+    #contacto .container .nav2 ul{
+        flex-wrap: nowrap;
+        margin: 0 0 0 auto;
+    }
+
+    #productos .container .nav2 li,
+    #gta6 .container .nav2 li,
+    #contacto .container .nav2 li{
+        margin: 0;
+    }
+
+    #productos .container .nav2 a,
+    #gta6 .container .nav2 a,
+    #contacto .container .nav2 a{
+        padding: 0.5rem;
+        font-size: clamp(0.8rem, 3.5vw, 1rem);
+    }
+
+    #productos h1{
+        margin-top: 1rem;
+    }
+
+    #gta6 h1,
+    #contacto h1{
+        margin-top: 0.5rem;
+    }
+
+    #gta6 .container .row .col-md-12 h2,
+    #contacto .pagina-oficial h2{
+        font-size: clamp(1.5rem, 6vw, 2.25rem);
+        padding: 1rem;
+    }
+
+    #contacto .container p,
+    #contacto .pagina-oficial p{
+        font-size: 1.1rem;
+        overflow-wrap: anywhere;
+    }
+
+    #contacto .container form input,
+    #contacto .container form textarea,
+    #contacto .container form button{
+        font-size: 1rem;
+    }
+}
